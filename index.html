@@ -88,7 +88,10 @@
 <header class="top">
   <div class="top-inner">
     <button class="brand" id="home" type="button"><span aria-hidden="true"></span>기록 게시판</button>
-    <button class="button" id="settings" type="button">기록 연결</button>
+    <div class="group">
+      <a class="button" href="https://github.com/ewlazz/dc-comment-archive/blob/main/board/README.md">파일 없이 보기</a>
+      <button class="button" id="settings" type="button">기록 연결</button>
+    </div>
   </div>
 </header>
 <main>
@@ -102,8 +105,9 @@
 
   <section class="panel empty" id="empty">
     <h2>내 게시판 열기</h2>
-    <p class="hint">기록을 열면 글 목록이 여기에 표시됩니다.</p>
-    <button class="button primary" id="open" type="button">기록 열기</button>
+    <p class="hint">GitHub에 로그인하면 글 목록과 댓글을 바로 열 수 있어요.</p>
+    <a class="button primary" href="https://github.com/ewlazz/dc-comment-archive/blob/main/board/README.md">게시판 바로 열기</a>
+    <button class="button" id="open" type="button">기록 파일 열기</button>
   </section>
 
   <section class="panel" id="board" aria-label="게시글 목록" hidden>
